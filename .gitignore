@@ -1,0 +1,16 @@
+# 编译产物
+build/
+*.elf
+*.bin
+*.hex
+*.map
+*.o
+*.d
+
+# IDE / 编辑器配置
+.idea/
+.vscode/
+*.iml
+
+# STM32CubeMX 生成的缓存文件
+.mxproject
